@@ -2,10 +2,9 @@
 
 <br />
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/kitpanel-wordmark-dark.png" />
-  <img src="assets/kitpanel-wordmark-light.png" alt="KitPanel" width="140" />
-</picture>
+<p>
+  <img src="assets/uninstaller-icon.png" alt="KitPanel Uninstaller" width="128" />
+</p>
 
 <h1>KitPanel Uninstaller</h1>
 
@@ -40,6 +39,24 @@
 
 > [!NOTE]
 > This repository hosts releases and documentation only. The Free edition is a self-contained ZIP for Windows 10/11 x64. No separate .NET install is needed.
+
+## Screenshots
+
+Real app views in **Light (White) Mode (Free)** and **Ambient Mode (Ultra)**.
+
+### Light (White) Mode — Free
+
+| Uninstaller | Browsers Cleaner |
+| :---: | :---: |
+| ![Uninstaller in Light Mode](assets/screenshots/uninstaller-light-free.png) | ![Browsers Cleaner in Light Mode](assets/screenshots/browsers-cleaner-light-free.png) |
+| **Uninstaller** — installed apps with clean monochrome cards and checkboxes. | **Browsers Cleaner** — browser caches and leftovers in a tree with real icons and sizes. |
+
+### Ambient Mode — Ultra
+
+| Plans & Features | Storage Explorer |
+| :---: | :---: |
+| ![Plans and Features in Ambient Mode](assets/screenshots/plans-ambient-ultra.png) | ![Storage Explorer in Ambient Mode](assets/screenshots/storage-explorer-ambient-ultra.png) |
+| **Plans & Features** — Free, Pro and Ultra cards over the midnight-indigo starfield. | **Storage Explorer** — big files, duplicates and installers with frosted glass panels. |
 
 ## Quick Start
 
@@ -93,6 +110,13 @@ The hash must match [`SHA256SUMS.txt`](SHA256SUMS.txt) exactly. The same checksu
 ---
 
 <div align="center">
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/kitpanel-wordmark-dark.png" />
+    <img src="assets/kitpanel-wordmark-light.png" alt="KitPanel" width="84" />
+  </picture>
+</p>
 
 <p><strong>Power tools. Total control.</strong> — KitPanel · Bhaktapur, Nepal</p>
 
