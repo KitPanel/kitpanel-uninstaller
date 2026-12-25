@@ -1,104 +1,110 @@
-# KitPanel Uninstaller
+<div align="center">
 
-**Gone means gone.** A clean, modern Windows uninstaller and cleanup toolkit.
+<img src="assets/uninstaller-icon.png" alt="KitPanel Uninstaller icon" width="88" height="88" />
 
-KitPanel Uninstaller removes a program, its leftovers, its registry keys and its
-traces — and shows you exactly what it found before anything is deleted. It is a
-portable Windows 10/11 x64 app built with .NET 10. No installer, no background
-service and no account are needed.
+<br />
 
-- Product page: <https://kitpanelhq.web.app/uninstaller>
-- Pricing and plans: <https://kitpanelhq.web.app/#pricing>
-- Releases: <https://github.com/kitpanel/kitpanel-uninstaller/releases>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/kitpanel-wordmark-dark.png" />
+  <img src="assets/kitpanel-wordmark-light.png" alt="KitPanel" width="140" />
+</picture>
 
-> **Beta software.** KitPanel Uninstaller can permanently delete files, folders
-> and registry entries. Read the Beta Safety Disclaimer inside the download
-> (`BETA_DISCLAIMER.md`) before use. Test on a VM or keep backups first.
+<h1>KitPanel Uninstaller</h1>
 
-## Download
+<p><strong>Gone means gone.</strong></p>
 
-Get the latest Free edition from the
-[Releases page](https://github.com/kitpanel/kitpanel-uninstaller/releases/latest):
+<p>
+  <a href="https://github.com/KitPanel/kitpanel-uninstaller/releases/latest"><img src="https://img.shields.io/badge/version-v0.1.0--beta-111111?style=flat-square&amp;labelColor=555555" alt="v0.1.0-beta" /></a>
+  <a href="https://kitpanelhq.web.app/uninstaller"><img src="https://img.shields.io/badge/platform-Windows%2010%2F11%20x64-111111?style=flat-square&amp;labelColor=555555" alt="Windows 10/11 x64" /></a>
+  <a href="https://dotnet.microsoft.com/"><img src="https://img.shields.io/badge/runtime-.NET%2010%20Self--Contained-111111?style=flat-square&amp;labelColor=555555" alt=".NET 10 Self-Contained" /></a>
+  <a href="https://github.com/KitPanel/kitpanel-uninstaller/releases/latest"><img src="https://img.shields.io/badge/format-Portable%20ZIP-111111?style=flat-square&amp;labelColor=555555" alt="Portable ZIP" /></a>
+  <a href="https://kitpanelhq.web.app/uninstaller#pricing"><img src="https://img.shields.io/badge/plan-Free%20%C2%B7%207--Day%20Pro%20Trial-111111?style=flat-square&amp;labelColor=555555" alt="Free · 7-Day Pro Trial" /></a>
+</p>
 
-- `KitPanelUninstaller-v0.1.0-beta-win-x64.zip` — Free edition, Windows x64,
-  self-contained (no separate .NET install required).
-- `SHA256SUMS.txt` — SHA-256 checksum for the ZIP.
+<p>
+  <a href="https://github.com/KitPanel/kitpanel-uninstaller/releases/latest"><strong>Download v0.1.0-beta</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://kitpanelhq.web.app/uninstaller"><strong>Product Page</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://kitpanelhq.web.app/uninstaller#pricing"><strong>Pricing</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://kitpanelhq.web.app"><strong>KitPanel HQ</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://x.com/kitpanel"><strong>@kitpanel on X</strong></a>
+</p>
 
-This repository is a **releases and documentation** repository. It contains no
-source code.
+</div>
 
-## Install and run
+---
 
-1. Download `KitPanelUninstaller-v0.1.0-beta-win-x64.zip`.
-2. Verify its SHA-256 checksum (see below).
-3. Extract the ZIP to any folder.
-4. Run `Uninstaller.UI.exe`.
+> [!WARNING]
+> **Beta software.** KitPanel Uninstaller can permanently delete files, folders, and registry entries. Read `BETA_DISCLAIMER.md` inside the ZIP before use. Back up important data or create a System Restore point, and test on a VM first.
 
-To remove the app, delete the extracted folder. App data is stored under
-`%LOCALAPPDATA%\ProjectUninstaller` and can be removed separately.
+> [!NOTE]
+> This repository hosts releases and documentation only. The Free edition is a self-contained ZIP for Windows 10/11 x64. No separate .NET install is needed.
 
-## Verify the SHA-256 checksum
+## Quick Start
 
-Compare the hash of your downloaded ZIP with the value in `SHA256SUMS.txt`.
+1. **Download** — get `KitPanelUninstaller-v0.1.0-beta-win-x64.zip` from [Releases](https://github.com/KitPanel/kitpanel-uninstaller/releases/latest).
+2. **Verify SHA-256** — compare the file hash with [`SHA256SUMS.txt`](SHA256SUMS.txt) using the snippet below.
+3. **Extract & run** — unzip to any folder and run `Uninstaller.UI.exe`.
 
-PowerShell:
+> [!NOTE]
+> **Automatic 7-Day Free Pro Trial.** The Pro feature set unlocks on first launch for 7 days. No card and no account. When the trial ends, the app stays on Free.
+
+## What's Included
+
+Items marked **Pro** or **Ultra** need that edition. Everything else is in Free.
+
+| Group | Tools |
+| :--- | :--- |
+| **Uninstall & Leftovers** | Uninstaller workspace · Deep leftover cleanup · Forced uninstall · Registry cleaner · Batch uninstall up to 3 apps **Free** · Hunter Mode **Pro** · Traced Programs **Pro** |
+| **4 Cleaners** | Windows cleaner · Office cleaner · Browsers cleaner · Junk files cleaner |
+| **Privacy & Shredder** | Evidence Remover **Pro** · Unrecoverable Delete **Pro** · Real-Time Monitoring **Pro** · Logs Database **Pro** |
+| **System Tools & Backup** | Autorun manager · Windows Apps · Windows Tools · History · Backup Manager & Restore Points **Pro** · Custom Groups **Pro** · Storage Explorer **Ultra** · Advanced Mode **Ultra** |
+
+## Editions
+
+| Edition | Price | Highlights |
+| :--- | :--- | :--- |
+| **Free** | **$0** · forever | Core uninstaller · 4 cleaners · Batch uninstall up to 3 apps · Automatic 7-day Pro Trial |
+| **Pro** | **$5.99** Early Bird · one-time | Batch uninstall up to 10 apps · Traced Programs · Hunter Mode · Logs Database · Evidence Remover · Unrecoverable Delete · Backup Manager & Restore Points · Custom Groups · Real-Time Monitoring |
+| **Ultra** | **$14.99/yr** | Everything in Pro · Storage Explorer · Advanced Mode · Unlimited batch · Priority Support · AI Leftover Analysis `Coming Soon` · Cloud Sync `Coming Soon` |
+
+The Free edition is free forever. Compare plans and use Redeem Code inside the app under **Plans & Features** — see [Pricing](https://kitpanelhq.web.app/uninstaller#pricing).
+
+## Verify Download (SHA-256)
 
 ```powershell
-Get-FileHash .\KitPanelUninstaller-v0.1.0-beta-win-x64.zip -Algorithm SHA256
+$zip = "KitPanelUninstaller-v0.1.0-beta-win-x64.zip"
+Get-FileHash .\$zip -Algorithm SHA256
+Get-Content .\SHA256SUMS.txt
 ```
 
-Command Prompt:
+The hash must match [`SHA256SUMS.txt`](SHA256SUMS.txt) exactly. The same checksum is attached to the release. If it does not match, do not run the file.
 
-```bat
-certutil -hashfile KitPanelUninstaller-v0.1.0-beta-win-x64.zip SHA256
-```
+## Requirements & Beta Limits
 
-The hash must match `SHA256SUMS.txt` exactly. If it does not match, do not run
-the file.
-
-## Free vs Pro vs Ultra
-
-All editions use the same app binary. Tiers unlock extra tools at runtime in the
-app (Plans & Features page, Redeem Code, or the automatic 7-day Pro Trial).
-
-| | Free | Pro | Ultra |
-|---|---|---|---|
-| Core uninstaller, Windows Apps, Autorun, Windows Tools, History | Yes | Yes | Yes |
-| 4 Cleaners (Windows, Office, Browsers, Junk Files) | Yes | Yes | Yes |
-| Batch uninstall | Up to 3 apps | Up to 10 apps | Unlimited |
-| Traced Programs | — | Yes | Yes |
-| Hunter Mode | — | Yes | Yes |
-| Logs Database | — | Yes | Yes |
-| Evidence Remover | — | Yes | Yes |
-| Unrecoverable Delete | — | Yes | Yes |
-| Backup Manager & Restore Points | — | Yes | Yes |
-| Custom Groups | — | Yes | Yes |
-| Real-Time Monitoring | — | Yes | Yes |
-| Storage Explorer | — | — | Yes |
-| Advanced Mode | — | — | Yes |
-| Priority Support | — | — | Yes |
-
-The Free edition is free forever. See
-<https://kitpanelhq.web.app/#pricing> for current Pro and Ultra prices.
-
-## Requirements
-
-- Windows 10 or 11, x64.
-- The .NET 10 runtime is bundled in the ZIP.
-
-## Known limits in v0.1.0-beta
-
-- Beta quality; some secondary views are still being polished.
-- Binaries are not code-signed, so SmartScreen warnings are expected.
-- No installer, Start Menu shortcuts or Add/Remove Programs entry.
-- Windows x64 only.
+- Windows 10 or 11, x64. The .NET 10 runtime is bundled in the ZIP.
+- Binaries are unsigned; SmartScreen warnings are expected.
+- No installer, Start Menu shortcuts, or Add/Remove Programs entry. To remove the app, delete the extracted folder.
+- App data is stored under `%LOCALAPPDATA%\ProjectUninstaller`.
+- Beta quality: some secondary views are still being polished.
 - Tier gating is a runtime feature switch, not a security boundary.
 
-## Links
+---
 
-- Website: <https://kitpanelhq.web.app/uninstaller>
-- Pricing: <https://kitpanelhq.web.app/#pricing>
-- Releases: <https://github.com/kitpanel/kitpanel-uninstaller/releases>
-- Organization: <https://github.com/kitpanel>
+<div align="center">
 
-See [CHANGELOG.md](CHANGELOG.md) for release history.
+<p><strong>Power tools. Total control.</strong> — KitPanel · Bhaktapur, Nepal</p>
+
+<p>
+  <a href="https://kitpanelhq.web.app/uninstaller">Product Page</a> ·
+  <a href="https://kitpanelhq.web.app/uninstaller#pricing">Pricing</a> ·
+  <a href="https://kitpanelhq.web.app">KitPanel HQ</a> ·
+  <a href="https://github.com/KitPanel/kitpanel-uninstaller/releases">Releases</a> ·
+  <a href="CHANGELOG.md">Changelog</a> ·
+  <a href="https://x.com/kitpanel">@kitpanel</a>
+</p>
+
+</div>
