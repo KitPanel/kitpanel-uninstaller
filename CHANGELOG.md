@@ -35,8 +35,8 @@ Verify the ZIP with the checksum before running it. See the
 - **Update check** — the app can check the public GitHub Releases page for a
   newer version from the settings menu.
 - **Monochrome KitPanel design** — light and dark themes, English and German.
-- **Portable, self-contained build** — extract the ZIP and run
-  `Uninstaller.UI.exe`. No installer or admin rights required.
+- **Portable, single-file self-contained build** — extract the ZIP and run
+  `KitPanel Uninstaller.exe`. No installer or admin rights required.
 
 ### Tiers
 

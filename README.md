@@ -45,7 +45,7 @@
 
 1. **Download** — get `KitPanelUninstaller-v0.1.0-beta-win-x64.zip` from [Releases](https://github.com/KitPanel/kitpanel-uninstaller/releases/latest).
 2. **Verify SHA-256** — compare the file hash with [`SHA256SUMS.txt`](SHA256SUMS.txt) using the snippet below.
-3. **Extract & run** — unzip to any folder and run `Uninstaller.UI.exe`.
+3. **Extract & run** — unzip to any folder and run `KitPanel Uninstaller.exe` (the ZIP contains one self-contained executable plus `BETA_DISCLAIMER.md`).
 
 > [!NOTE]
 > **Automatic 7-Day Free Pro Trial.** The Pro feature set unlocks on first launch for 7 days. No card and no account. When the trial ends, the app stays on Free.
