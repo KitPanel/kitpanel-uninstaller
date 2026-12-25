@@ -2,9 +2,10 @@
 
 <br />
 
-<p>
-  <img src="assets/uninstaller-icon.png" alt="KitPanel Uninstaller" width="128" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/uninstaller-mark-dark.png" />
+  <img src="assets/uninstaller-mark-light.png" alt="KitPanel Uninstaller" width="160" />
+</picture>
 
 <h1>KitPanel Uninstaller</h1>
 
@@ -42,21 +43,22 @@
 
 ## Screenshots
 
-Real app views in **Light (White) Mode (Free)** and **Ambient Mode (Ultra)**.
+Real app views in **Light Mode**, **Dark Mode**, and **Ambient Mode**.
 
-### Light (White) Mode — Free
+### Light & Dark Mode — Free
 
-| Uninstaller | Browsers Cleaner |
+| Light (White) Mode | Dark Mode |
 | :---: | :---: |
-| ![Uninstaller in Light Mode](assets/screenshots/uninstaller-light-free.png) | ![Browsers Cleaner in Light Mode](assets/screenshots/browsers-cleaner-light-free.png) |
+| ![Uninstaller in Light Mode](assets/screenshots/uninstaller-light-free.png) | ![Browsers Cleaner in Dark Mode](assets/screenshots/browsers-cleaner-dark-free.png) |
 | **Uninstaller** — installed apps with clean monochrome cards and checkboxes. | **Browsers Cleaner** — browser caches and leftovers in a tree with real icons and sizes. |
 
 ### Ambient Mode — Ultra
 
-| Plans & Features | Storage Explorer |
-| :---: | :---: |
-| ![Plans and Features in Ambient Mode](assets/screenshots/plans-ambient-ultra.png) | ![Storage Explorer in Ambient Mode](assets/screenshots/storage-explorer-ambient-ultra.png) |
-| **Plans & Features** — Free, Pro and Ultra cards over the midnight-indigo starfield. | **Storage Explorer** — big files, duplicates and installers with frosted glass panels. |
+<p align="center">
+  <img src="assets/screenshots/plans-ambient-ultra.png" alt="Plans and Features in Ambient Mode" width="860" />
+</p>
+
+**Plans & Features** — Free, Pro and Ultra cards over the midnight-indigo starfield and frosted glass.
 
 ## Quick Start
 
