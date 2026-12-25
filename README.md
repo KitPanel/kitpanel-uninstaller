@@ -16,7 +16,11 @@
   <a href="https://kitpanelhq.web.app/uninstaller"><img src="https://img.shields.io/badge/platform-Windows%2010%2F11%20x64-111111?style=flat-square&amp;labelColor=555555" alt="Windows 10/11 x64" /></a>
   <a href="https://dotnet.microsoft.com/"><img src="https://img.shields.io/badge/runtime-.NET%2010%20Self--Contained-111111?style=flat-square&amp;labelColor=555555" alt=".NET 10 Self-Contained" /></a>
   <a href="https://github.com/KitPanel/kitpanel-uninstaller/releases/latest"><img src="https://img.shields.io/badge/format-Portable%20ZIP-111111?style=flat-square&amp;labelColor=555555" alt="Portable ZIP" /></a>
-  <a href="https://kitpanelhq.web.app/uninstaller#pricing"><img src="https://img.shields.io/badge/plan-Free%20%C2%B7%207--Day%20Pro%20Trial-111111?style=flat-square&amp;labelColor=555555" alt="Free · 7-Day Pro Trial" /></a>
+  <a href="https://kitpanelhq.web.app/uninstaller#pricing"><img src="https://img.shields.io/badge/trial-7--Day%20Free%20Pro%20Trial%20%C2%B7%20No%20Card-FF6B00?style=flat-square&amp;labelColor=111111" alt="7-Day Free Pro Trial · No Card" /></a>
+</p>
+
+<p>
+  <strong>Every download automatically unlocks a 7-Day Free Pro Trial on first launch — no credit card and no account required.</strong>
 </p>
 
 <p>
@@ -66,8 +70,8 @@ Real app views in **Light Mode**, **Dark Mode**, and **Ambient Mode**.
 2. **Verify SHA-256** — compare the file hash with [`SHA256SUMS.txt`](SHA256SUMS.txt) using the snippet below.
 3. **Extract & run** — unzip to any folder and run `KitPanel Uninstaller.exe` (the ZIP contains one self-contained executable plus `BETA_DISCLAIMER.md`).
 
-> [!NOTE]
-> **Automatic 7-Day Free Pro Trial.** The Pro feature set unlocks on first launch for 7 days. No card and no account. When the trial ends, the app stays on Free.
+> [!TIP]
+> **7-Day Free Pro Trial included with every download.** Every download automatically unlocks a **7-Day Free Pro Trial** on first launch — no credit card and no account required. When the trial ends, the app stays on Free.
 
 ## What's Included
 
@@ -80,13 +84,16 @@ Items marked **Pro** or **Ultra** need that edition. Everything else is in Free.
 | **Privacy & Shredder** | Evidence Remover **Pro** · Unrecoverable Delete **Pro** · Real-Time Monitoring **Pro** · Logs Database **Pro** |
 | **System Tools & Backup** | Autorun manager · Windows Apps · Windows Tools · History · Backup Manager & Restore Points **Pro** · Custom Groups **Pro** · Storage Explorer **Ultra** · Advanced Mode **Ultra** |
 
-## Editions
+## Editions & Early Bird Pricing
+
+> [!IMPORTANT]
+> **Early Bird discounts are live for a limited time:** **Pro 50% OFF** (~~$12~~ **$5.99** one-time) and **Ultra 48% OFF** (~~$29~~ **$14.99 / year**).
 
 | Edition | Price | Highlights |
 | :--- | :--- | :--- |
-| **Free** | **$0** · forever | Core uninstaller · 4 cleaners · Batch uninstall up to 3 apps · Automatic 7-day Pro Trial |
-| **Pro** | **$5.99** Early Bird · one-time | Batch uninstall up to 10 apps · Traced Programs · Hunter Mode · Logs Database · Evidence Remover · Unrecoverable Delete · Backup Manager & Restore Points · Custom Groups · Real-Time Monitoring |
-| **Ultra** | **$14.99/yr** | Everything in Pro · Storage Explorer · Advanced Mode · Unlimited batch · Priority Support · AI Leftover Analysis `Coming Soon` · Cloud Sync `Coming Soon` |
+| **Free** | **$0** · forever | Core tools · Batch Uninstall up to 3 apps · **7-Day Free Pro Trial included** |
+| **Pro** · `Recommended` · **`50% OFF Early Bird`** | ~~$12~~ **$5.99** one-time · Forever | Batch up to 10 apps · Real-Time Monitoring · Traced Programs · Hunter Mode · Logs · Evidence Remover · Unrecoverable Delete · Backup Manager & Restore Points · Custom Groups |
+| **Ultra** · **`48% OFF Early Bird`** | ~~$29~~ **$14.99 / year** (or **$2.99 / mo**) · Pro → Ultra Year 1: **$9.99** | Everything in Pro · Storage Explorer · Advanced Mode · Unlimited Batch · Priority Support · **Coming Soon:** AI Leftover Analysis & Cloud Sync |
 
 The Free edition is free forever. Compare plans and use Redeem Code inside the app under **Plans & Features** — see [Pricing](https://kitpanelhq.web.app/uninstaller#pricing).
 
