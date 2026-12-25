@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="assets/uninstaller-icon.png" alt="KitPanel Uninstaller icon" width="88" height="88" />
-
 <br />
 
 <picture>
