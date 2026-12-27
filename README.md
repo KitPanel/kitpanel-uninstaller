@@ -12,10 +12,10 @@
 <p><strong>Gone means gone.</strong></p>
 
 <p>
-  <a href="https://github.com/KitPanel/kitpanel-uninstaller/releases/latest"><img src="https://img.shields.io/badge/version-v0.1.0--beta-111111?style=flat-square&amp;labelColor=555555" alt="v0.1.0-beta" /></a>
+  <a href="https://github.com/KitPanel/kitpanel-uninstaller/releases/latest"><img src="https://img.shields.io/badge/version-v0.1.1--beta-111111?style=flat-square&amp;labelColor=555555" alt="v0.1.1-beta" /></a>
   <a href="https://kitpanelhq.web.app/uninstaller"><img src="https://img.shields.io/badge/platform-Windows%2010%2F11%20x64-111111?style=flat-square&amp;labelColor=555555" alt="Windows 10/11 x64" /></a>
   <a href="https://dotnet.microsoft.com/"><img src="https://img.shields.io/badge/runtime-.NET%2010%20Self--Contained-111111?style=flat-square&amp;labelColor=555555" alt=".NET 10 Self-Contained" /></a>
-  <a href="https://github.com/KitPanel/kitpanel-uninstaller/releases/latest"><img src="https://img.shields.io/badge/format-Portable%20ZIP-111111?style=flat-square&amp;labelColor=555555" alt="Portable ZIP" /></a>
+  <a href="https://github.com/KitPanel/kitpanel-uninstaller/releases/latest"><img src="https://img.shields.io/badge/format-Standalone%20.exe-111111?style=flat-square&amp;labelColor=555555" alt="Standalone .exe in ZIP" /></a>
   <a href="https://kitpanelhq.web.app/uninstaller#pricing"><img src="https://img.shields.io/badge/trial-7--Day%20Free%20Pro%20Trial%20%C2%B7%20No%20Card-FF6B00?style=flat-square&amp;labelColor=111111" alt="7-Day Free Pro Trial · No Card" /></a>
 </p>
 
@@ -24,7 +24,7 @@
 </p>
 
 <p>
-  <a href="https://github.com/KitPanel/kitpanel-uninstaller/releases/latest"><strong>Download v0.1.0-beta</strong></a>
+  <a href="https://github.com/KitPanel/kitpanel-uninstaller/releases/latest"><strong>Download v0.1.1-beta</strong></a>
   &nbsp;·&nbsp;
   <a href="https://kitpanelhq.web.app/uninstaller"><strong>Product Page</strong></a>
   &nbsp;·&nbsp;
@@ -40,10 +40,10 @@
 ---
 
 > [!WARNING]
-> **Beta software.** KitPanel Uninstaller can permanently delete files, folders, and registry entries. Read `BETA_DISCLAIMER.md` inside the ZIP before use. Back up important data or create a System Restore point, and test on a VM first.
+> **Beta software.** KitPanel Uninstaller can permanently delete files, folders, and registry entries. Read the release notes before use. Back up important data or create a System Restore point, and test on a VM first.
 
 > [!NOTE]
-> This repository hosts releases and documentation only. The Free edition is a self-contained ZIP for Windows 10/11 x64. No separate .NET install is needed.
+> This repository hosts releases and documentation only. The Free edition ships as a **Standalone `.exe`** inside a ZIP for Windows 10/11 x64 — no installer required, and no separate .NET install is needed.
 
 ## Screenshots
 
@@ -66,9 +66,9 @@ Real app views in **Light Mode**, **Dark Mode**, and **Ambient Mode**.
 
 ## Quick Start
 
-1. **Download** — get `KitPanelUninstaller-v0.1.0-beta-win-x64.zip` from [Releases](https://github.com/KitPanel/kitpanel-uninstaller/releases/latest).
+1. **Download** — get `KitPanelUninstaller-v0.1.1-beta-win-x64.zip` from [Releases](https://github.com/KitPanel/kitpanel-uninstaller/releases/latest).
 2. **Verify SHA-256** — compare the file hash with [`SHA256SUMS.txt`](SHA256SUMS.txt) using the snippet below.
-3. **Extract & run** — unzip to any folder and run `KitPanel Uninstaller.exe` (the ZIP contains one self-contained executable plus `BETA_DISCLAIMER.md`).
+3. **Extract & run** — unzip to any folder and run the **Standalone `.exe`**, `KitPanel Uninstaller.exe` — no installer required (the ZIP contains only this single self-contained executable).
 
 > [!TIP]
 > **7-Day Free Pro Trial included with every download.** Every download automatically unlocks a **7-Day Free Pro Trial** on first launch — no credit card and no account required. When the trial ends, the app stays on Free.
@@ -100,7 +100,7 @@ The Free edition is free forever. Compare plans and use Redeem Code inside the a
 ## Verify Download (SHA-256)
 
 ```powershell
-$zip = "KitPanelUninstaller-v0.1.0-beta-win-x64.zip"
+$zip = "KitPanelUninstaller-v0.1.1-beta-win-x64.zip"
 Get-FileHash .\$zip -Algorithm SHA256
 Get-Content .\SHA256SUMS.txt
 ```
@@ -109,9 +109,9 @@ The hash must match [`SHA256SUMS.txt`](SHA256SUMS.txt) exactly. The same checksu
 
 ## Requirements & Beta Limits
 
-- Windows 10 or 11, x64. The .NET 10 runtime is bundled in the ZIP.
+- Windows 10 or 11, x64. The .NET 10 runtime is bundled in the Standalone `.exe` inside the ZIP.
 - Binaries are unsigned; SmartScreen warnings are expected.
-- No installer, Start Menu shortcuts, or Add/Remove Programs entry. To remove the app, delete the extracted folder.
+- No installer, Start Menu shortcuts, or Add/Remove Programs entry. To remove the app, delete the extracted executable/folder.
 - App data is stored under `%LOCALAPPDATA%\ProjectUninstaller`.
 - Beta quality: some secondary views are still being polished.
 - Tier gating is a runtime feature switch, not a security boundary.

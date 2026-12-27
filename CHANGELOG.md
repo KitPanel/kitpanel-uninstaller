@@ -2,6 +2,55 @@
 
 All notable changes to KitPanel Uninstaller are listed here.
 
+## v0.1.1-beta (2026-12-27)
+
+### Download
+
+- `KitPanelUninstaller-v0.1.1-beta-win-x64.zip` — Free edition, Windows x64, **Standalone `.exe`** inside (no installer required).
+- `SHA256SUMS.txt`
+
+Verify the ZIP with the checksum before running it. See the
+[README](README.md#verify-the-sha-256-checksum) for instructions.
+
+### What's New & Fixed
+
+#### Redesigned Batch Uninstall
+
+- New 4-stage monochrome dialog: **Review & Configure → Live Progress Queue** (with `Skip current` and `Stop batch`) → **Unified Leftovers Review** (grouped by app) → **Complete Summary**.
+- Single System Restore Point option offered before the batch starts.
+- Clear tier limits: **3 apps Free**, **10 apps Pro & Trial**, **Unlimited Ultra**.
+- Theme-aware logo, accurate cancel/stop notifications, and a new multi-select right-side inspector showing all checked apps with their combined size.
+
+#### Complete Uninstall & Leftover Removal
+
+- Fixed missed main `.exe` and nested install folders: `InstallPathResolver` now infers install paths from `DisplayIcon`, `UninstallString`, `QuietUninstallString`, `App Paths`, shortcuts, and `%LocalAppData%\Programs`.
+- Explicit 64-bit/32-bit registry view handling.
+- Detached native uninstaller waits for Inno Setup, NSIS, and MSI helpers.
+- Safe target process stopping via `ProcessSafety`.
+- Shortcut target-path matching.
+- Depth-1 `Program Files\<Vendor>\<App>` scan.
+- `FileDeletionHelper` clears `ReadOnly`/`Hidden`/`System` attributes and adds a `MoveFileEx` reboot fallback.
+
+#### Ambient Mode Audio Fix
+
+- Fixed buzzing/broken playback on other PCs by embedding and caching the MP3 cleanly and removing the legacy fallback.
+- Audio is pre-extracted and warmed up asynchronously for faster first start; fails silently when no audio device is present.
+
+#### Custom Groups Multi-Select Fix
+
+- Fixed adding multiple checked apps via `New Group`, `Add to Group...`, and `Remove from Group` by syncing checkbox state immediately and snapshotting targets before opening dialogs.
+- Added group actions to the grid right-click menu.
+
+#### UI & Notification Polish
+
+- Fixed top-left logo rendering/contrast in Single and Batch uninstall dialogs across Light, Dark, and Ambient modes.
+- Updated upgrade/trial notification handling and tier copy.
+
+#### Licensing & Trial Protection
+
+- Added single-use redeem-code claiming (1 PC per key, reinstall re-activation allowed on the same PC, revocation support).
+- Added server-backed 7-day Pro Trial with clock-rollback protection.
+
 ## v0.1.0-beta — 2026-12-25
 
 **Gone means gone.**

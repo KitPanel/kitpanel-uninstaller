@@ -1,1 +1,1 @@
-e48df13a3f373a0c4f04bdadde0bd8fca45d9ef29bf3fa5e20ad87446b337d34  KitPanelUninstaller-v0.1.0-beta-win-x64.zip
+c642916623a11aa51d5cdc139c2b123e0bb9c03e4d783553672602f66d650b38  KitPanelUninstaller-v0.1.1-beta-win-x64.zip
