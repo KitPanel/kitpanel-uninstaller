@@ -2,6 +2,43 @@
 
 All notable changes to KitPanel Uninstaller are listed here.
 
+## v0.1.2-beta (2026-12-28)
+
+### Download
+
+- `KitPanelUninstaller-v0.1.2-beta-win-x64.zip` — Free edition, Windows x64, **Standalone `.exe` inside (no installer required).
+- `SHA256SUMS.txt`
+
+Verify the ZIP with the checksum before running it. See the
+[README](README.md#verify-the-sha-256-checksum) for instructions.
+
+### What's New & Fixed
+
+#### In-App Auto-Updater
+
+- One-click update flow from the `Update available` notice: downloads the release ZIP and `SHA256SUMS.txt` from GitHub over HTTPS, verifies the SHA-256 strictly (fails closed on missing or mismatched hashes), guards against Zip Slip, swaps the single-file `.exe` safely with backup and rollback, and relaunches.
+- The update dialog matches Light, Dark, and Ambient themes and shows clear `Downloading` / `Verifying SHA-256` / `Installing & restarting` states.
+- Starting with `v0.1.2-beta`, manual ZIP downloads are no longer required for future releases.
+
+#### Storage Explorer Overhaul
+
+- Dramatically faster scanning (up to ~7.6× faster on large drives in testing) with a persistent versioned GZip hash cache across scans and responsive cancellation.
+- Hierarchical expandable tree views across all 5 tabs (`Folders`, `Big Files`, `Duplicate Files`, `Old Downloads & Installers`, `Empty Folders & Orphan Caches`) with size bars and comma-formatted counts.
+- Real Windows app and file icons with crisp generic fallbacks.
+- Default `Duplicates ≥ 1 MB` filter and opt-in `Include system/dev folders` toggle (keeps total folder sizes accurate).
+- Accurate `Reclaimable` calculation (excludes Big Files and active installed app binaries; counts only extra duplicate copies).
+- Redesigned context-aware toolbar (red-outlined `Unrecoverable Shred`, duplicate-only actions separated) and matching right-click context menus across every tab.
+
+#### Security & Licensing Hardening
+
+- Local license records are protected with Windows DPAPI (`CurrentUser`) and bound to the machine HWID, so copied AppData records fail closed to Free on another PC.
+
+#### Fixes & Polish
+
+- Fixed a pre-selection checkbox bug on startup.
+- Refined the Ambient Mode music credit into a subtle hover tip on the toggle.
+- Added category section headers in Horizontal Top-Nav mode.
+- Updated onboarding wording (`Welcome to KitPanel Uninstaller`).
 ## v0.1.1-beta (2026-12-27)
 
 ### Download
