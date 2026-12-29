@@ -2,11 +2,47 @@
 
 All notable changes to KitPanel Uninstaller are listed here.
 
+## v0.2.0-beta (2026-12-29)
+
+### Download
+
+- `KitPanelUninstaller-v0.2.0-beta-win-x64.zip` - Free edition, Windows x64, **Standalone `.exe`** inside (no installer required).
+- `SHA256SUMS.txt`
+
+Verify the ZIP with the checksum before running it. See the
+[README](README.md#verify-the-sha-256-checksum) for instructions.
+
+### What's New & Fixed
+
+#### New: Move to Drive (PRO, unlocked in 7-day free trial)
+
+- Move installed apps, AppData/cache folders, or custom/Documents folders to another drive with NTFS directory junctions so apps keep launching from the exact same spot.
+- Whole-PC drive selector, lazy expandable trees, `A-Z` / `Z-A` / `#` / `Size` / `Drive` sorting, cross-tab multi-select batch moving, right-click junction menu, and real app icons.
+- Media-aware `robocopy` (SSD-to-SSD tuned, HDD-safe low threading), byte/count verification, atomic `.kp_bak` backup and rollback, one-click `Move Back (Undo)`, read-only Detected Junctions inspector, Feature Preview tab, and locked Free preview page.
+
+#### Critical safety fix: Leftover scanner isolation
+
+- Hardened leftover matching so generic tokens (`games`, `launcher`, `client`, etc.) can never delete unrelated Desktop/Start Menu shortcuts, Steam shortcut icons (`\steam\games\*.ico`), or Riot/other launcher metadata.
+- Added `.url` target verification, foreign launcher exclusions, shared-root rejection, and confidence gating (only High-confidence matches are pre-checked).
+
+#### Stability & packaging
+
+- Enabled `IncludeNativeLibrariesForSelfExtract=true` permanently for clean-PC single-file launches.
+- Fixed a `Move to Drive` startup resource crash.
+- Fixed `LoadingBanner` clipping.
+
+#### Polish & onboarding
+
+- Added `Move to Drive` tutorial step (`12 / 29`).
+- Updated the final tutorial step to `You're ready to use KitPanel Uninstaller`.
+- Added a subtle `Leave a review` Trustpilot link in Settings.
+- Note: 729 automated tests passing, 0 build warnings.
+
 ## v0.1.2-beta (2026-12-28)
 
 ### Download
 
-- `KitPanelUninstaller-v0.1.2-beta-win-x64.zip` — Free edition, Windows x64, **Standalone `.exe` inside (no installer required).
+- `KitPanelUninstaller-v0.1.2-beta-win-x64.zip` - Free edition, Windows x64, **Standalone `.exe` inside (no installer required).
 - `SHA256SUMS.txt`
 
 Verify the ZIP with the checksum before running it. See the
@@ -43,7 +79,7 @@ Verify the ZIP with the checksum before running it. See the
 
 ### Download
 
-- `KitPanelUninstaller-v0.1.1-beta-win-x64.zip` — Free edition, Windows x64, **Standalone `.exe`** inside (no installer required).
+- `KitPanelUninstaller-v0.1.1-beta-win-x64.zip` - Free edition, Windows x64, **Standalone `.exe`** inside (no installer required).
 - `SHA256SUMS.txt`
 
 Verify the ZIP with the checksum before running it. See the
@@ -88,7 +124,7 @@ Verify the ZIP with the checksum before running it. See the
 - Added single-use redeem-code claiming (1 PC per key, reinstall re-activation allowed on the same PC, revocation support).
 - Added server-backed 7-day Pro Trial with clock-rollback protection.
 
-## v0.1.0-beta — 2026-12-25
+## v0.1.0-beta (2026-12-25)
 
 **Gone means gone.**
 
@@ -105,33 +141,33 @@ Verify the ZIP with the checksum before running it. See the
 
 ### Highlights
 
-- **Uninstaller workspace** — installed-program list with search,
+- **Uninstaller workspace** - installed-program list with search,
   system-component filter, inspector drawer, batch actions and status bar.
-- **Deep cleanup** — leftover file and registry detection and removal,
+- **Deep cleanup** - leftover file and registry detection and removal,
   registry cleaner, junk-file cleaner, browser cleaner, Office cleaner and
   Windows cleaner.
-- **System tools** — autorun manager, Windows apps, Windows tools, process
+- **System tools** - autorun manager, Windows apps, Windows tools, process
   monitor, traced programs, history and log database.
-- **Backup and evidence tools** — backup/restore manager and evidence remover.
-- **Hunter Mode** — catches newly installed programs and bundled extras.
-- **Storage Explorer** — finds large, duplicate and orphaned files.
-- **Plans & Features** — Free, Pro and Ultra tiers with a 7-day Pro Trial,
+- **Backup and evidence tools** - backup/restore manager and evidence remover.
+- **Hunter Mode** - catches newly installed programs and bundled extras.
+- **Storage Explorer** - finds large, duplicate and orphaned files.
+- **Plans & Features** - Free, Pro and Ultra tiers with a 7-day Pro Trial,
   Redeem Code support, and upgrade links to
   <https://kitpanelhq.web.app/#pricing>.
-- **Update check** — the app can check the public GitHub Releases page for a
+- **Update check** - the app can check the public GitHub Releases page for a
   newer version from the settings menu.
-- **Monochrome KitPanel design** — light and dark themes, English and German.
-- **Portable, single-file self-contained build** — extract the ZIP and run
+- **Monochrome KitPanel design** - light and dark themes, English and German.
+- **Portable, single-file self-contained build** - extract the ZIP and run
   `KitPanel Uninstaller.exe`. No installer or admin rights required.
 
 ### Tiers
 
-- **Free** — core uninstaller, 4 cleaners, batch uninstall up to 3 apps and
+- **Free** - core uninstaller, 4 cleaners, batch uninstall up to 3 apps and
   the 7-day Pro Trial.
-- **Pro** — adds traced programs, Hunter Mode, logs database, evidence remover,
+- **Pro** - adds traced programs, Hunter Mode, logs database, evidence remover,
   unrecoverable delete, backup manager and restore points, custom groups,
   real-time monitoring and batch uninstall up to 10 apps.
-- **Ultra** — adds Storage Explorer, Advanced Mode, unlimited batch and
+- **Ultra** - adds Storage Explorer, Advanced Mode, unlimited batch and
   priority support.
 
 ### Known limits
